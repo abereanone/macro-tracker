@@ -14,21 +14,21 @@
     "foods:foundation:sql": "node scripts/generate-foundation-food-inserts.mjs FoodData_Central_foundation_food_json_2026-04-30.json --out foundation-food-inserts.sql"
   },
   "dependencies": {
-    "@vitejs/plugin-react": "^5.0.0",
+    "@vitejs/plugin-react": "^6.3.1",
     "barcode-detector": "3.2.5",
     "lucide-react": "^0.468.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "resend": "^6.43.1",
-    "typescript": "^5.8.0",
-    "vite": "^7.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
     "zxing-wasm": "3.1.8"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20260501.0",
+    "@cloudflare/workers-types": "^5.20261209.1",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
-    "vitest": "^3.0.0",
+    "vitest": "^5.1.2",
     "wrangler": "^4.173.0"
   }
 }
